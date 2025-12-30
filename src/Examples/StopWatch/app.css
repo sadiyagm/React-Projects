@@ -1,0 +1,29 @@
+body {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    border: 0;
+    text-align: center;
+}
+
+.input {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    /* position: relative; */
+    /* top:100px; */
+    margin-top: 50px;
+}
+
+.input-box {
+    height: 4rem;
+    width: 4rem;
+    border: 1px solid black;
+    margin: 2px;
+    /* position: absolute; */
+    text-align: center;
+
+}
+button{
+    margin:5px;
+}

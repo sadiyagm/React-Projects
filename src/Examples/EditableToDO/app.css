@@ -1,0 +1,43 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    height: 100vh;
+    width: 100vw;
+    text-align: center;
+}
+
+#root {
+    height: 100%;
+    width: 100%
+}
+
+.maintodo {
+    min-height: 50%;
+    width: 50%;
+    border: 1px solid black;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.inputfield {}
+
+.Listsname {}
+
+.butns {
+    margin: 5px;
+}
+
+.lists {
+    display: flex;
+    justify-content: center;
+}
+
+li {
+    display: flex;
+    align-items: center;
+}
+
+span {
+    /* width: 41px; */
+    display: inline-flex;
+}

@@ -1,0 +1,31 @@
+body {
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.s_main {
+
+    height: 30px;
+    width: 260px;
+    border: 1px solid black;
+    align-items: center;
+    margin: 5px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.s_progress {
+    height: 40px;
+    /* width:70%; */
+    border: 1px solid black;
+    align-items: center;
+    background-color: green;
+    color: white;
+    transition-property: width;
+    transition-duration: 2s;
+    transition-timing-function: ease-in;
+    transition-delay: 2s;
+    text-align: right;
+    transition: 0.2s ease-in ;
+}

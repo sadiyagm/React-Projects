@@ -1,0 +1,61 @@
+body {
+    height: 100vh;
+    width: 100vw;
+    margin: 0px;
+}
+
+#root {
+    width: 100%;
+    height: 100%;
+}
+
+header {
+    text-align: center;
+    height: 100px;
+    margin-top: 20px;
+    border: 1px solid black;
+    background-color: blanchedalmond;
+}
+
+.button-box {
+    height: inherit;
+    margin-top: 20px;
+}
+.viewdetail{
+    text-align-last: center;
+}
+
+label {
+    font-weight: bolder;
+    display: flex;
+    gap: 48px;
+    margin-top: 20px;
+}
+
+main {
+    height: 96%;
+}
+
+h2 {
+    text-align: center;
+}
+
+button {
+    margin-right: 20px;
+}
+
+
+.App {
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.formain {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    gap: 3px;
+    margin: auto;
+    margin-top: 10px;
+    box-sizing: border-box
+}

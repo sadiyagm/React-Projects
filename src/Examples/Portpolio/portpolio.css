@@ -1,0 +1,137 @@
+body{
+    background-color:#008080;
+}
+.main{
+    display:flex;
+    color:white;
+    
+}
+.row{
+    border:1px black;
+    color:white;
+}
+.middle{
+    display: flex;
+    height:50vh;
+    /* width: 50vw; */
+    flex-direction: column-reverse;
+    color:white;
+    /* margin: inherit; */
+
+}
+.column2{
+    display: flex;
+    flex-direction: column;
+    /* place-items: flex-start; */
+    /* align-items: center; */
+    text-align: -webkit-auto;
+    text-align-last: left;
+    color:white;
+}
+    
+
+
+.link1{
+    color: black;
+}
+    .link2{
+        color:black
+    }
+.icons-main{
+    display: flex;
+    flex-direction: column;
+    flex-basis: content;
+    color:white;
+}
+
+.link1:hover{
+    background-color: white;
+}
+.link2:hover{
+    background-color: white;
+}
+
+.view1{
+    width: 138px;
+  height: 50px;
+  border: 1px solid black;
+  padding: 10px;
+  margin: 10px;
+  margin-right: 543px;
+  color:white;
+}
+.svg-view:hover{
+    /* transform: rotate(135deg); */
+    /* transform: rotate(-45deg); */
+    transform:translate3d(0px, -100%, 0px);
+    /* transform:translate3d(0px,AUTO,0px); */
+
+}
+
+.view-main{
+    text-align: -webkit-center;
+    color:white
+
+}
+.view-work{
+    text-align: center;
+    border:none;
+    background-color: #008080;
+}
+.view1:hover{
+    background-color: darkmagenta;
+}
+.arrowdown{
+    transition-duration: 300ms;}
+.about{
+    height: 25vh;
+    display: flex;
+    /* text-align: center; */
+    text-align: center;
+    margin-left: 903px;
+    margin-top: 230px;
+    text-decoration-line: underline;
+    text-decoration-color: hotpink;
+color:white;
+}
+
+    .about-main{
+        height: 94vh;
+    display: flex;
+    align-items: center;
+    margin-top: -452px;
+    color:white;
+
+
+    }
+
+    .skill-main{
+        margin: 0px;
+    margin-top: 118px;
+    }
+    .col-auto{
+        margin-right: 324px;
+
+    }
+    .skill{
+        text-decoration-line: underline;
+        text-decoration-color: hotpink;
+    color:white;
+    margin-left: -221px;
+    justify-content: space-around;
+    }
+    .tech{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .tech:hover{
+        
+    }
+    .img{
+        width: 128px;
+    }
+
+img{
+    margin:10px
+}
+   

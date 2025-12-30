@@ -1,0 +1,65 @@
+body {
+    width: 100vw;
+    height: 100vh;
+    text-align: center;
+
+}
+
+#root {
+    width: 100%;
+    height: 100%;
+}
+
+.CrouselMain {
+
+    height: 50%;
+    width: 50%;
+    /* border: 1px solid black; */
+    margin: auto;
+    margin-top: 71px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: black;
+}
+
+.img-main {
+    height: 484%;
+    width: 100%;
+}
+
+img {
+    height: 20%;
+    width: 58%;
+    aspect-ratio: unset;
+
+}
+
+.leftArrow {
+    display: flex;
+    align-items: center;
+}
+
+.rightArrow {
+    display: flex;
+    align-items: center;
+}
+
+button {
+    font-size: xx-large;
+}
+
+.btn {
+    font-size: xxx-large;
+    border: none;
+    width: 50px;
+    height: 73px;
+    color: chocolate;
+    display: flex;
+    flex-direction: column-reverse;
+
+}
+
+.btn:hover {
+    background-color: beige;
+
+}

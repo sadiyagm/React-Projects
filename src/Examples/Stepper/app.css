@@ -1,0 +1,67 @@
+body {
+    height: 100%;
+    width: 100%;
+
+    text-align: center;
+    margin: 1px
+}
+
+.s_number {
+    width: 51px;
+    height: 49px;
+    border: 1px solid black;
+    border-radius: 57%;
+    text-align: center;
+    /* display: flex; */
+    /* align-items: center; */
+    background-color: white;
+}
+
+.s_stepper {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.s_main {
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    position: relative;
+    margin:auto;
+
+}
+
+h3 {
+    height: inherit;
+    align-content: center;
+
+}
+
+.Active {
+    background-color: royalblue;
+}
+
+.Completed {
+    background-color: green;
+}
+
+.p-main {
+    width: 80%;
+    height: 10px;
+    position: absolute;
+    margin: auto;
+    transform: translateX(-50%);
+    left: 50%;
+    top: 12%;  
+      z-index: -1;
+
+}
+
+.progress{
+    width:0;
+    background-color: green;
+/*  */
+}

@@ -1,0 +1,101 @@
+body{
+    height:100%;
+    width:100%;
+}
+
+.s_mainBorder{
+ border:1px solid black;
+ width:50%;
+ /* height:30rem; */
+ margin: 63px auto 0px auto;
+/* position:absolute */
+}
+.s_header_main{
+ background-color: lightslategray;
+ height:10%;
+ display: flex;
+ gap: 29px;
+}
+.btn-first{
+    height: 47px;
+    width: 121px;
+    background-color: lightcoral;
+   
+    }
+.btn-first:hover{
+background-color:cadetblue;
+}
+.s_profileMain{
+
+
+    /* flex-direction: column;
+    position: absolute;
+    justify-content: center;
+    display: flex;
+    gap: 54px;
+    text-align-last: center;
+    width:30% */
+    padding-left:30px;
+    /* max-height: 30rem; */
+    overflow: auto;
+    display: flex;
+    flex-direction: column
+;
+
+}
+.s_Profiledetails{
+    display: flex
+    ;
+        justify-content: center;
+        flex-direction: column;
+        max-width: 18rem;
+        gap:20px;
+        padding: 24px;
+}
+.s_error_block{
+  /* border:1px solid black; */
+  /* width:164px;
+  height:40px;
+  position: absolute;
+  left:50%;
+  top:50%; */
+  /* box-shadow: 0 0 60px grey; */
+  color:red;
+  background-color: none    ;
+
+}
+.s_interests_main{
+    /* display: flex;
+    align-items: left;
+    position: absolute;
+    left: -247px;
+    top: 20px;
+    gap:3px;
+    text-align-last: start; */
+    display: flex;
+    flex-direction: column;
+
+}
+h4{
+    /* width:120%; */
+}
+.s_interestgeneral{
+    /* position: absolute; */
+    /* left: 35px; */
+}
+.s_interestfield{
+    display: flex
+    ;
+        gap: 9px;
+}
+.s_buttons{
+    display: flex;
+    justify-content: center;
+    padding-top: 19px;
+    gap: 18px;
+}
+.s_theme{
+    display: flex;
+    flex-direction: column;
+    padding:3px
+}

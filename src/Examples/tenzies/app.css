@@ -1,0 +1,72 @@
+body {
+  /* background-image: url('https://images.pexels.com/photos/255379/pexels-photo-255379.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500'); */
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-color: blue;
+}
+
+#root {
+  width: 200vw;
+  /* flex:display */
+  height: 90vh;
+
+}
+
+.rowmain {
+
+  display: flex;
+  justify-content: center;
+  width: 59vw;
+  height: 58%;
+}
+
+.divmain {
+  display: flex;
+  justify-content: center;
+  height: 100%;
+  width: inherit;
+
+}
+
+.cardmain {
+  height: 107%;
+}
+
+.cardbody {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.cardtitle {
+
+  display: flex;
+  justify-content: center;
+  font-variant: petite-caps;
+}
+
+.button {
+  /* width: 101px; */
+  display: flex;
+  /* flex-direction: column; */
+  justify-content: center;
+}
+
+.rollbutton1 {
+  display: flex;
+  justify-content: space-around;
+
+
+}
+
+.innerbutton {
+  height: 47px;
+  width: 47px;
+  border-radius: 14px;
+  background-color: aqua;
+}
+
+.innerbutton.freeze {
+  background-color: green;
+  ;
+}

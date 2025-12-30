@@ -1,0 +1,17 @@
+/* #root{
+    width:100vh
+} */
+/* .s_main{
+    width: inherit;
+    height: inherit;
+    display: flex;
+    justify-self: anchor-center
+
+} */
+/* .s_container{
+    margin: 0px 0px;
+} */
+
+.display{
+    display:none;
+}

@@ -1,0 +1,24 @@
+body{
+    text-align: center;
+    margin:2px;
+    display: flex;
+    justify-content: center;
+
+}
+textDecoration{
+    text-decoration: line-through;
+}
+.s_show{
+    /* display: inline; */
+    display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+}
+.main{
+    display: flex
+    ;
+        flex-direction: column;
+        gap: 7px;
+        justify-self: start;
+}

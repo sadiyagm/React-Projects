@@ -1,0 +1,56 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    width: 100vw;
+    height: 100vh;
+    text-align: center;
+
+}
+
+#root {
+    width: inherit;
+    height: inherit;
+}
+
+.Toastmain {
+    height: 50%;
+    width: 50%;
+    /* border: 2px solid black; */
+    margin: auto;
+    margin-top: 100px;
+}
+
+.main-calltoast {}
+
+.toast-msg {
+
+    height: 55px;
+    width: 400px;
+    /* border: 1px solid black; */
+    /* position: absolute; */
+    right: 5px;
+    top: 9px;
+    /* border: 1px solid black; */
+    border-radius: 7px;
+    text-align: justify;
+}
+
+p {
+    color: white;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    margin-right:8px;
+    cursor: pointer;
+}
+
+.buttonmain {
+    font-size:x-large;
+}
+.hide{
+    display :none;
+}
+.showtoast{
+    position: absolute;
+    right:0px;
+}

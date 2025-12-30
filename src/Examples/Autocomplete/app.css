@@ -1,0 +1,43 @@
+img{
+    height: 200px;
+    /* width: 200px; */
+    border:2px solid black;
+    padding:2px;
+    margin:3px
+}
+.s_main{
+    display:flex;
+    margin: 47px;
+
+}
+.s_id{
+    margin:2px
+}
+.s_main1{
+    text-align: center;
+}
+.s_ing{
+    /* display: flex; */
+    /* flex-direction: colum; */
+    /* font-weight:800; */
+    /* font-variant: small-caps; */
+    /* margin:2px; */
+    display: block;
+    text-align: initial;
+}
+.detail-main{
+/* border:2px solid black; */
+word-break: break-all;
+padding:2px;
+width:50%;
+/* text-align: center; */
+/* align-self: auto; */
+justify-self: center;
+}
+input{
+    width:1000px
+}
+label{
+    /* font:900; */
+    /* width:200px; */
+}

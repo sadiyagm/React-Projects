@@ -1,0 +1,68 @@
+
+ [
+    {
+        "question":"What is the Largest Planet on solar Sysyem ?",
+        "answerOptions":
+        [
+          {  "a":"Saturn","iscorrect":false},
+          {  "a":"mars","iscorrect":false},
+          {  "a":"earrth","iscorrect":false},
+          {  "a":"Jupiter","iscorrect":true}
+        ]
+    },
+    {
+        "question":"What is the Capital  of france  ?",
+        "answerOptions":[
+          {  "a":"paris","iscorrect":true},
+          {  "a":"london","iscorrect":false},
+          {  "a":"Berlin","iscorrect":false},
+          {  "a":"NY","iscorrect":false}
+        ]
+    },
+    {
+        "question":"What is the most popular social media ?",
+        "answerOptions":[
+          {  "a":"fb","iscorrect":false},
+          {  "a":"Twitter","iscorrect":false},
+          {  "a":"Insta","iscorrect":true},
+          {  "a":"Youtube","iscorrect":false}
+        ]
+    },
+    {
+        "question":"What is the currency of UK ?",
+        "answerOptions":[
+          {  "a":"Inr","iscorrect":false},
+          {  "a":"Euro","iscorrect":true},
+          {  "a":"Dollar","iscorrect":false},
+          {  "a":"Dhirams","iscorrect":false}
+        ]
+    },
+    {
+        "question":"Great Wall of China is present in ?",
+        "answerOptions":[
+          {  "a":"China","iscorrect":true},
+          {  "a":"London","iscorrect":false},
+          {  "a":"england","iscorrect":false},
+          {  "a":"India","iscorrect":false}
+        ]
+    },
+    {
+        "question":"National Brid of India ?",
+        "answerOptions":
+        [
+          {  "a":"Crow","iscorrect":false},
+          {  "a":"Pigion","iscorrect":false},
+          {  "a":"Peacock","iscorrect":true},
+          {  "a":"Parrot","iscorrect":false}
+        ]
+    },
+    {
+        "question":"National Animal of India ?",
+        "answerOptions":[
+          {  "a":"Cheetha   ","iscorrect":false},
+          {  "a":"Giragff","iscorrect":false},
+          {  "a":"Tiger","iscorrect":true},
+          {  "a":"Lion","iscorrect":false}
+        ]
+    }
+]

@@ -1,0 +1,48 @@
+.body{
+    background-color: white;
+    background-color: none;
+}
+.card-main{
+    width: 21rem;
+    height: 16rem;
+}
+.main-container{
+    display: flex
+;
+    justify-content: center;
+    /* margin-top: 150px; */
+    height: 90vh;
+    align-items: center;
+}
+
+.title{
+    display: flex
+    ;
+        justify-content: center;
+        color: black;
+    
+}
+.circle{
+    height: 3rem;
+    width: 3rem;
+    border: 1px solid black;
+    border-radius: 23px 23px 23px 23px;
+}
+   
+.circle-main{
+    display:flex;
+    justify-content: space-around;
+   
+}
+.circle1{
+    /* background-color: plum; */
+    /* margin: 0px; */
+}
+.circle2{
+    /* background-color: pink; */
+    /* margin: 0px; */
+}
+.circle3{
+    /* background-color: blueviolet; */
+    /* margin: 0px; */
+}

@@ -1,0 +1,32 @@
+[
+  {"id":"1",
+    "firstName":"John",
+     "lastName":"Doe",
+     "imageurl":"",
+    "email":"john67@gmial.com",
+    "contact":3455689876,
+    "age":34,
+    "salary":34000,
+    "address":"newtown",
+    "dob":"23/04/1995"
+},
+  {"firstName":"Anna",
+   "lastName":"Smith",
+  "imageurl":"",
+    "email":"smith@gmial.com",
+    "contact":90763478991,
+    "age":45,
+    "salary":95,
+    "address":"bangalore",
+    "dob":"23/04/1995"
+},
+  {"firstName":"Peter", "lastName":"Jones",
+  "imageurl":"",
+    "email":"peterjones@gmial.com",
+    "contact":234562424,
+    "age":54,
+    "salary":1,
+    "address":"New Jersy",
+       "dob":"23/04/1995"
+}
+]

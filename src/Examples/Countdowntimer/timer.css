@@ -1,0 +1,40 @@
+.s_row{
+    width: 30rem;
+    justify-self: center;
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+}
+.s_button{
+    display:flex;
+    justify-content: center;
+    gap:1px
+}
+.s_input{
+    border:none;
+   text-align: center;
+   height: 50px;
+   width: 90px;
+   font-size: 50px;
+}
+.s_stop{
+    /* display: none; */
+    height:50px;
+    width:10%;
+    background-color: blueviolet;
+
+.s_stop:hover{
+    background-color:grey;
+}
+}
+.s_start{
+    height:50px;
+    width:10%
+}
+.s_reset{
+    height:50px;
+    width:10%
+}
+.disnon{
+    display: none;
+}

@@ -1,0 +1,64 @@
+{
+    "name": "Root",
+    "id": 1,
+    "isFolder": true,
+    "isOpen": false,
+    "folder": [
+        {
+            "name": "Folder1",
+            "id": 2,
+            "isFolder": true,
+            "isOpen": false,
+            "folder": [
+                {
+                    "name": "file1",
+                    "id": 3,
+                    "isFolder": false,
+                    "isOpen": false
+                }
+            ]
+        },
+        {
+            "name": "Folder2",
+            "id": 4,
+            "isFolder": true,
+             "isOpen":false,
+            "folder": [
+                {
+                    "name": "file2",
+                    "id": 5,
+                    "isFolder": false,
+                     "isOpen":false
+                }
+            ]
+        },
+        {
+            "name": "Folder3",
+            "id": 6,
+            "isFolder": true,
+             "isOpen":false,
+            "folder": [
+                {
+                    "name": "learning",
+                    "id": 7,
+                    "isFolder": true,
+                     "isOpen":false,
+                    "folder": [
+                        {
+                            "name": "details.js",
+                            "id": 8,
+                            "isFolder": false,
+                             "isOpen":false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "index.html",
+            "id": 9,
+            "isFolder": false,
+             "isOpen":false
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+    export const data = [
+        {
+            id: 1,
+            name: "Fruits",
+            children: [
+                {
+                    id: 2, name: "Citrus", children: [
+                        { id: 3, name: "Orange" }, { id: 4, name: "Lemon" }
+                    ]
+                },
+                {
+                    id: 5, name: "Berries", children: [
+                        { id: 6, name: "Straberry" }, { id: 7, name: "Blueberries" }
+
+                    ]
+                }
+            ]
+        },
+        {
+            id: 8,
+            name: "Vegetables"
+        }
+    ]

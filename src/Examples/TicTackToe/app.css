@@ -1,0 +1,21 @@
+body {
+    height: 100vh;
+    width: 100vw;
+    text-align: center;
+}
+
+.btn-main {
+    height: 70%;
+    width: 20%;
+    /* border: 1px solid black; */
+
+    /* display: flex; */
+margin-top:200px;
+}
+
+.btn-child {
+    height: 75px;
+    width: 97px;
+    border: 1px solid black;
+    margin: 2px;
+}

@@ -1,0 +1,33 @@
+body{
+    width:100vw;
+    height:100vh;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#root{
+    width:100%;
+    margin:auto;
+}
+
+.s_num{
+    height:29px;
+    width:29px;
+    border:1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(var(--cols,10),35px);
+    grid-template-rows: repeat(var(--rows,10),35px);
+    user-select: none;
+
+
+}
+.selected{
+    background-color: lightblue;
+}
